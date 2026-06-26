@@ -1,0 +1,4 @@
+*.o
+thompson
+*.dot
+*.png
